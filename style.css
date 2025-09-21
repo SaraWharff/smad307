@@ -1,0 +1,78 @@
+body { background-color: slategrey;
+	   font-family: "Open Sans", sans-serif;
+       font-style: normal;
+	   font-size: 16px;
+	   color: #3b5159;
+     }
+
+.rounded-image {
+  width: auto;
+  height: auto;
+  border-radius: 140px;
+  float: right;
+  margin: 15px;
+               }
+
+ul {
+  list-style-image: url("paw.png");
+  list-style-type: circle;
+  list-style-position: inside;
+   }
+
+h1, h2 { font-family: "Londrina Solid", sans-serif;
+	     font-style: normal;
+	     text-transform: uppercase;
+       }
+
+h1 { font-weight: 400;
+     font-size: 80px;
+	 color: #E5BDBD;
+	 text-shadow: 3px 2px #2A5366;
+	 text-align: center;
+   }
+
+h2 { font-weight: 300;
+     font-size: 30px;
+	 color: #2A5366;
+   }
+
+a:link, a:visited {color: white;}
+
+a:hover {color: #F5FA8E;
+		 text-decoration: none;
+        }
+
+a:active {color: white;}
+
+strong {
+  color: #F5FA8E;
+       }
+
+#header, #content, #references {
+  width: 800px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-right: 50px;
+  padding-left: 50px;
+  margin-top: 10px;
+  margin-bottom: 0;
+  margin-left: auto;
+  margin-right: auto;
+	                           }
+ 
+#header {
+  background-color: white;
+  line-height: 8px;
+        }
+
+#content {
+	background-image: url("bluepapertexture.png");
+         }
+
+#references {
+  line-height: 12px;
+  background-color: #E5BDBD;
+            }
+
+
+
